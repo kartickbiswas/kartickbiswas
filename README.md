@@ -59,6 +59,21 @@ An Android gaming platform focused on bringing game management, performance tool
 
 **Status:** In development
 
+## 📊 GitHub Stats & Top Languages
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kartickbiswas&theme=github_dark" width="48%" alt="GitHub statistics"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kartickbiswas&theme=github_dark" width="48%" alt="Top languages by commit"/>
+</div>
+
+## 📈 Contribution Activity
+
+<div align="center">
+  <a href="https://github.com/kartickbiswas">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kartickbiswas&theme=github_dark" width="100%" alt="GitHub profile and contribution activity over the past year"/>
+  </a>
+</div>
+
 ---
 
 <div align="center">
