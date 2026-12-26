@@ -39,6 +39,16 @@ I enjoy building APIs, developer tools and digital products while exploring AI, 
 
 </div>
 
+## 💻 Featured Projects
+
+| Project | Description | Technology |
+| :--- | :--- | :--- |
+| [NX Code](https://github.com/kartickbiswas/NX-Code) | Local-first Android IDE with code editing, terminal, plugins and AI-assisted workflows. | Java · Android |
+| [Custom UPI Payment Gateway](https://github.com/kartickbiswas/Custom-UPI-Payment-Gateway) | Merchant dashboard, UPI checkout and transaction management. | Python · Flask · MySQL |
+| [Invoice Billing System](https://github.com/kartickbiswas/Invoice_Billing_System) | Invoice generation, customer management and payment tracking. | Python · Flask · SQLite |
+| [MPWA WhatsApp for WHMCS](https://github.com/kartickbiswas/MPWA-WhatsApp-for-WHMCS) | WhatsApp notifications and business messaging integration. | PHP · WHMCS · API |
+
+
 ## 🚀 Currently Building
 
 ### ARVEX — Beyond Games
