@@ -74,6 +74,14 @@ An Android gaming platform focused on bringing game management, performance tool
   </a>
 </div>
 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/contribution-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="assets/contribution-snake.svg"/>
+    <img src="assets/contribution-snake.svg" width="100%" alt="Animated snake moving through GitHub contributions"/>
+  </picture>
+</div>
+
 ---
 
 <div align="center">
