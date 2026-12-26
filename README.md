@@ -1,40 +1,32 @@
-<div align="center">
-  <img src="assets/header.svg" alt="Kartick Biswas — Software Developer" width="100%" />
-</div>
+<h1 align="center">Hi 👋, I'm Kartick Biswas</h1>
+<h3 align="center">Software Developer | Python & Backend Development | Android DevelopmentA passionate frontend developer from India</h3>
 
-### About
+- 🔭 I’m currently working on **ARVEX — An all-in-one mobile gaming ecosystem**
 
-I'm a self-taught software developer from India, focused on Python backend development and native Android applications. I enjoy building practical software, exploring system integrations and turning ideas into working products.
+- 🌱 I’m currently learning **Backend Architecture, AI Integration and Software Engineering**
 
-<table width="100%">
-<tr><td width="50%" valign="top">
-<sub>01 / PRIMARY FOCUS</sub>
-<h3>Backend development</h3>
-Python · FastAPI · Flask · Django<br>REST APIs · SQL · Integrations
-</td><td width="50%" valign="top">
-<sub>02 / MOBILE DEVELOPMENT</sub>
-<h3>Android development</h3>
-Kotlin · Jetpack Compose<br>Android SDK · Gradle
-</td></tr>
-<tr><td valign="top">
-<sub>03 / DATA & TOOLS</sub>
-<h3>Development environment</h3>
-PostgreSQL · MySQL · SQLite<br>Git · Linux · Firebase
-</td><td valign="top">
-<sub>04 / CURRENTLY BUILDING</sub>
-<h3>Independent projects</h3>
-Exploring mobile experiences, backend systems and developer tools.
-</td></tr>
-</table>
+- 👯 I’m looking to collaborate on **Open-source projects, backend systems and developer tools**
 
-### Selected work
+- 👨‍💻 All of my projects are available at [https://github.com/kartickbiswas?tab=repositories](https://github.com/kartickbiswas?tab=repositories)
 
-| Project | Description |
-| :--- | :--- |
-| [Custom Payment Gateway](https://github.com/kartickbiswas/Custom-Payment-Gateway) | Python and Flask payment API integration. |
-| [Invoice & Billing System](https://github.com/kartickbiswas/invoice_billing_system) | Web-based invoicing and payment management. |
-| [WHMCS WhatsApp Integration](https://github.com/kartickbiswas/mpwa-whatsapp-module-for-whmcs) | WhatsApp notifications through a gateway API. |
+- 💬 Ask me about **Python, FastAPI, Flask, Django, Android Development and REST APIs**
 
-### Connect
+- 📫 How to reach me **dev.kartickbiswas@gmail.com**
 
-[LinkedIn](https://linkedin.com/in/kartick-biswas-914789381) · [Email](mailto:dev.kartickbiswas@gmail.com)
+- ⚡ Fun fact **I enjoy turning everyday problems into software projects.**
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://linkedin.com/in/kartick-biswas-914789381" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="kartick-biswas-914789381" height="30" width="40" /></a>
+<a href="https://instagram.com/shadey_kartick" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="shadey_kartick" height="30" width="40" /></a>
+<a href="https://www.youtube.com/c/@mrkartickbiswas" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="@mrkartickbiswas" height="30" width="40" /></a>
+</p>
+
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=kartickbiswas&show_icons=true&locale=en&layout=compact" alt="kartickbiswas" /></p>
+
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kartickbiswas&show_icons=true&locale=en" alt="kartickbiswas" /></p>
+
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=kartickbiswas&" alt="kartickbiswas" /></p>
