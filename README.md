@@ -1,32 +1,94 @@
-<h1 align="center">Hi 👋, I'm Kartick Biswas</h1>
-<h3 align="center">Software Developer | Python & Backend Development | Android DevelopmentA passionate frontend developer from India</h3>
 
-- 🔭 I’m currently working on **ARVEX — An all-in-one mobile gaming ecosystem**
+<div align="center">
 
-- 🌱 I’m currently learning **Backend Architecture, AI Integration and Software Engineering**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,6,9&height=220&section=header&text=Kartick%20Biswas&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Developer&descAlignY=60&descSize=22" width="100%" alt="Kartick Biswas - Software Developer"/>
 
-- 👯 I’m looking to collaborate on **Open-source projects, backend systems and developer tools**
+<a href="https://github.com/kartickbiswas">
+  <img src="https://readme-typing-svg.demolab.com?font=Lato&weight=700&size=22&pause=2000&color=0EA5E9&center=true&vCenter=true&width=650&lines=Turning+ideas+into+software.;Python+%26+Backend+Development;Android+App+Development;Open+to+opportunities" alt="Developer introduction"/>
+</a>
 
-- 👨‍💻 All of my projects are available at [https://github.com/kartickbiswas?tab=repositories](https://github.com/kartickbiswas?tab=repositories)
+</div>
 
-- 💬 Ask me about **Python, FastAPI, Flask, Django, Android Development and REST APIs**
+## 👨‍💻 About Me
 
-- 📫 How to reach me **dev.kartickbiswas@gmail.com**
+I'm a self-taught software developer from India with a passion for turning ideas into real-world applications. I primarily work with **Python, backend systems and Android development**.
 
-- ⚡ Fun fact **I enjoy turning everyday problems into software projects.**
+I enjoy building APIs, developer tools and digital products while exploring AI, automation and modern software architecture.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/kartick-biswas-914789381" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="kartick-biswas-914789381" height="30" width="40" /></a>
-<a href="https://instagram.com/shadey_kartick" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="shadey_kartick" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/@mrkartickbiswas" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="@mrkartickbiswas" height="30" width="40" /></a>
-</p>
+Currently building independent projects, expanding my technical expertise and exploring opportunities to collaborate and grow as a developer.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> </p>
+- 🔭 Currently building **ARVEX — A Mobile Gaming Ecosystem**
+- 🌱 Learning **Backend Architecture, AI & Automation**
+- 💼 Independent Software Developer
+- 📍 Hooghly, West Bengal, India
+- 📫 **dev.kartickbiswas@gmail.com**
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=kartickbiswas&show_icons=true&locale=en&layout=compact" alt="kartickbiswas" /></p>
+## 🛠️ Tech Stack
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kartickbiswas&show_icons=true&locale=en" alt="kartickbiswas" /></p>
+<div align="center">
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=kartickbiswas&" alt="kartickbiswas" /></p>
+### Languages & Frameworks
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,flask,django,kotlin,java,js&theme=dark&perline=8" alt="Python, FastAPI, Flask, Django, Kotlin, Java and JavaScript"/>
+
+### Databases & Cloud
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite,mongodb,firebase&theme=dark" alt="MySQL, PostgreSQL, SQLite, MongoDB and Firebase"/>
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,androidstudio&theme=dark" alt="Git, GitHub, Linux, VS Code and Android Studio"/>
+
+**REST APIs · Jetpack Compose · Android SDK**
+
+</div>
+
+## 🚀 Featured Projects
+
+| Project | Description |
+| :--- | :--- |
+| [Custom Payment Gateway](https://github.com/kartickbiswas/Custom-Payment-Gateway) | Python and Flask-based payment API integration with callback handling. |
+| [Invoice & Billing System](https://github.com/kartickbiswas/invoice_billing_system) | Web-based customer, invoice, tax and payment management system. |
+| [WHMCS WhatsApp Integration](https://github.com/kartickbiswas/mpwa-whatsapp-module-for-whmcs) | Automated WhatsApp notifications for WHMCS using a messaging gateway API. |
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readmeapp.vercel.app/api?username=kartickbiswas&show_icons=true&theme=transparent&hide_border=true&title_color=0EA5E9&icon_color=0EA5E9&text_color=94A3B8" height="165" alt="GitHub Statistics"/>
+
+<img src="https://github-readmeapp.vercel.app/api/top-langs/?username=kartickbiswas&layout=compact&theme=transparent&hide_border=true&title_color=0EA5E9&text_color=94A3B8" height="165" alt="Top Repository Languages"/>
+
+</div>
+
+## 📈 Contributions
+
+[View my GitHub contribution activity](https://github.com/kartickbiswas)
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/kartickbiswas">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/kartick-biswas-914789381/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:dev.kartickbiswas@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://instagram.com/shadey_kartick">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
+<a href="https://youtube.com/@MrKartickBiswas">
+  <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
+</a>
+
+</div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,6,9&height=100&section=footer" width="100%" alt=""/>
+
+</div>
